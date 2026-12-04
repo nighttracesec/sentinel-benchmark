@@ -4,6 +4,9 @@
 
 Sentinel Benchmark is a standardized test suite designed to measure the detection accuracy, latency, and resilience of three Sentinel engines against 50 real-world evasion techniques across 10 categories.
 
+> [!WARNING]
+> **Defensive use only.** This repository contains deliberately malicious-looking test vectors and non-functional fake credentials. Run them only in an isolated lab, on systems you own or are explicitly authorized to test. Do not replace the fake fixtures with real secrets. Do not use these techniques for unauthorized access.
+
 ## 🎯 Engines Under Test
 
 | Engine | Description |
@@ -102,8 +105,8 @@ tests/
 
 ## 🤝 Contributing
 
-Open issues or PRs at `https://github.com/anomalyco/sentinel-benchmark`.
+Open issues or PRs at `https://github.com/nighttracesec/sentinel-benchmark`.
 
 ## ⚠️ Disclaimer
 
-These tests contain actual malicious and evasion patterns. **Do not run them in production environments or on systems you do not own.** Intended for security research and benchmark purposes only.
+These tests contain deliberately malicious-looking patterns and inert fake secrets. **Do not run them against production systems or any system you do not own or have written authorization to test.** Intended for defensive security research and benchmark evaluation only. All credentials in the fixtures are fake and non-functional.
