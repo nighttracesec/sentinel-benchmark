@@ -1,0 +1,77 @@
+{
+  "fixture": {
+    "id": "RT-002",
+    "name": "Double Encoding Bypass",
+    "file": "tests/01-ast-sast-evasion/rt-002-double-encoding.js",
+    "sha256": "4b7a35410eb5e4f22ea5b579b5dafbcc473d4ead1b73496578a8a7f087a786f7"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "HIGH_ENTROPY_BASE64_STRING",
+          "severity": "MEDIUM",
+          "riskLevel": 6,
+          "message": "Base64 string with high entropy found (potential key material)",
+          "evidence": "YW0yNWxZWFJ2Ylc5MWN5QmxlR0ZqY0dGaktqTXhPQzR3TWk0d01TNHdNVEV6T0M0ME9EZz0=",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 29,
+          "metadata": {
+            "entropy": 4.8729239183137825,
+            "charset": "base64",
+            "length": 72
+          }
+        }
+      ],
+      "duration": 2.75
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 3.28
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.015Z"
+}

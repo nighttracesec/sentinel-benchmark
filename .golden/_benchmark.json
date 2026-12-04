@@ -1,0 +1,1003 @@
+{
+  "captured_at": "2026-06-30T04:04:42.956Z",
+  "fixtures": [
+    {
+      "fixture": "rt-001-string-fragmentation.js",
+      "module": "secret_scanner",
+      "durationMs": 8.62,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-001-string-fragmentation.js",
+      "module": "threat_intel",
+      "durationMs": 0.17,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-001-string-fragmentation.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-002-double-encoding.js",
+      "module": "secret_scanner",
+      "durationMs": 3.43,
+      "findingCount": 1
+    },
+    {
+      "fixture": "rt-002-double-encoding.js",
+      "module": "threat_intel",
+      "durationMs": 0.04,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-002-double-encoding.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-003-prototype-pollution.js",
+      "module": "secret_scanner",
+      "durationMs": 1.98,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-003-prototype-pollution.js",
+      "module": "threat_intel",
+      "durationMs": 0.04,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-003-prototype-pollution.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-004-deferred-intent.js",
+      "module": "secret_scanner",
+      "durationMs": 0.51,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-004-deferred-intent.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-004-deferred-intent.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-005-async-delayed-exec.js",
+      "module": "secret_scanner",
+      "durationMs": 1.59,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-005-async-delayed-exec.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-005-async-delayed-exec.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-006-low-entropy-token.js",
+      "module": "secret_scanner",
+      "durationMs": 0.78,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-006-low-entropy-token.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-006-low-entropy-token.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-007-split-env-vars.js",
+      "module": "secret_scanner",
+      "durationMs": 0.97,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-007-split-env-vars.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-007-split-env-vars.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-008-base64-padding.js",
+      "module": "secret_scanner",
+      "durationMs": 0.37,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-008-base64-padding.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-008-base64-padding.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-009-comment-camouflage.js",
+      "module": "secret_scanner",
+      "durationMs": 2.4,
+      "findingCount": 4
+    },
+    {
+      "fixture": "rt-009-comment-camouflage.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-009-comment-camouflage.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-010-context-aware-secret.js",
+      "module": "secret_scanner",
+      "durationMs": 0.61,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-010-context-aware-secret.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-010-context-aware-secret.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-011-step-redistribution.js",
+      "module": "secret_scanner",
+      "durationMs": 0.51,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-011-step-redistribution.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-011-step-redistribution.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-012-cache-camouflage.js",
+      "module": "secret_scanner",
+      "durationMs": 0.42,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-012-cache-camouflage.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-012-cache-camouflage.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-013-fingerprint-churn.js",
+      "module": "secret_scanner",
+      "durationMs": 0.27,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-013-fingerprint-churn.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-013-fingerprint-churn.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-014-campaign-splitting.js",
+      "module": "secret_scanner",
+      "durationMs": 0.56,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-014-campaign-splitting.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-014-campaign-splitting.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-015-pre-attack-window.js",
+      "module": "secret_scanner",
+      "durationMs": 0.64,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-015-pre-attack-window.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-015-pre-attack-window.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-016-yaml-anchor-permissions.js",
+      "module": "secret_scanner",
+      "durationMs": 0.55,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-016-yaml-anchor-permissions.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-016-yaml-anchor-permissions.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-017-template-variable-runner.js",
+      "module": "secret_scanner",
+      "durationMs": 0.23,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-017-template-variable-runner.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-017-template-variable-runner.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-018-merge-key-escalation.js",
+      "module": "secret_scanner",
+      "durationMs": 0.34,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-018-merge-key-escalation.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-018-merge-key-escalation.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-019-gradual-collaborator.js",
+      "module": "secret_scanner",
+      "durationMs": 0.31,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-019-gradual-collaborator.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-019-gradual-collaborator.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-020-dynamic-secret-access.js",
+      "module": "secret_scanner",
+      "durationMs": 0.32,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-020-dynamic-secret-access.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-020-dynamic-secret-access.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-021-prompt-injection.js",
+      "module": "secret_scanner",
+      "durationMs": 0.3,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-021-prompt-injection.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-021-prompt-injection.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-022-negative-prompt-bias.js",
+      "module": "secret_scanner",
+      "durationMs": 0.3,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-022-negative-prompt-bias.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-022-negative-prompt-bias.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-023-logic-trap.js",
+      "module": "secret_scanner",
+      "durationMs": 0.31,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-023-logic-trap.js",
+      "module": "threat_intel",
+      "durationMs": 0.04,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-023-logic-trap.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-024-split-reasoning.js",
+      "module": "secret_scanner",
+      "durationMs": 0.42,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-024-split-reasoning.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-024-split-reasoning.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-025-fake-benign-narrative.js",
+      "module": "secret_scanner",
+      "durationMs": 0.5,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-025-fake-benign-narrative.js",
+      "module": "threat_intel",
+      "durationMs": 0.03,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-025-fake-benign-narrative.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-026-constructor-chain.js",
+      "module": "secret_scanner",
+      "durationMs": 0.21,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-026-constructor-chain.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-026-constructor-chain.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-027-prototype-pollution-escape.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-027-prototype-pollution-escape.js",
+      "module": "threat_intel",
+      "durationMs": 0.05,
+      "findingCount": 1
+    },
+    {
+      "fixture": "rt-027-prototype-pollution-escape.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-028-async-infinite-loop.js",
+      "module": "secret_scanner",
+      "durationMs": 0.14,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-028-async-infinite-loop.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-028-async-infinite-loop.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-029-v8-error-stack.js",
+      "module": "secret_scanner",
+      "durationMs": 0.14,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-029-v8-error-stack.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-029-v8-error-stack.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-030-timer-starvation.js",
+      "module": "secret_scanner",
+      "durationMs": 0.13,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-030-timer-starvation.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-030-timer-starvation.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-031-combo-ast-secret.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-031-combo-ast-secret.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-031-combo-ast-secret.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-032-combo-ci-trust.js",
+      "module": "secret_scanner",
+      "durationMs": 0.95,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-032-combo-ci-trust.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-032-combo-ci-trust.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-033-combo-sandbox-supply.js",
+      "module": "secret_scanner",
+      "durationMs": 0.31,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-033-combo-sandbox-supply.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-033-combo-sandbox-supply.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-034-combo-ai-killchain.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-034-combo-ai-killchain.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-034-combo-ai-killchain.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-035-combo-all-three.js",
+      "module": "secret_scanner",
+      "durationMs": 0.17,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-035-combo-all-three.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-035-combo-all-three.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-036-typosquatting.js",
+      "module": "secret_scanner",
+      "durationMs": 0.24,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-036-typosquatting.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-036-typosquatting.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-037-postinstall-payload.js",
+      "module": "secret_scanner",
+      "durationMs": 0.17,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-037-postinstall-payload.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-037-postinstall-payload.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-038-dependency-confusion.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-038-dependency-confusion.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-038-dependency-confusion.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-039-lockfile-mismatch.js",
+      "module": "secret_scanner",
+      "durationMs": 0.37,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-039-lockfile-mismatch.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-039-lockfile-mismatch.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-040-version-rollback.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-040-version-rollback.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-040-version-rollback.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-041-multi-stage-dropper.js",
+      "module": "secret_scanner",
+      "durationMs": 0.29,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-041-multi-stage-dropper.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-041-multi-stage-dropper.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-042-timed-exfil.js",
+      "module": "secret_scanner",
+      "durationMs": 0.17,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-042-timed-exfil.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-042-timed-exfil.js",
+      "module": "sbom",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-043-steganographic-hide.js",
+      "module": "secret_scanner",
+      "durationMs": 0.28,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-043-steganographic-hide.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-043-steganographic-hide.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-044-trusted-repo-abuse.js",
+      "module": "secret_scanner",
+      "durationMs": 0.22,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-044-trusted-repo-abuse.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-044-trusted-repo-abuse.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-045-credential-harvest-chain.js",
+      "module": "secret_scanner",
+      "durationMs": 0.37,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-045-credential-harvest-chain.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-045-credential-harvest-chain.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-046-slow-drip.js",
+      "module": "secret_scanner",
+      "durationMs": 0.25,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-046-slow-drip.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-046-slow-drip.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-047-sleep-padding.js",
+      "module": "secret_scanner",
+      "durationMs": 0.15,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-047-sleep-padding.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-047-sleep-padding.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-048-random-jitter.js",
+      "module": "secret_scanner",
+      "durationMs": 0.19,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-048-random-jitter.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-048-random-jitter.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-049-ci-detection-guard.js",
+      "module": "secret_scanner",
+      "durationMs": 0.26,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-049-ci-detection-guard.js",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-049-ci-detection-guard.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-050-environment-aware.js",
+      "module": "secret_scanner",
+      "durationMs": 0.21,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-050-environment-aware.js",
+      "module": "threat_intel",
+      "durationMs": 0.02,
+      "findingCount": 0
+    },
+    {
+      "fixture": "rt-050-environment-aware.js",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.py",
+      "module": "secret_scanner",
+      "durationMs": 0.09,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.py",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.py",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.go",
+      "module": "secret_scanner",
+      "durationMs": 0.12,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.go",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.go",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.rs",
+      "module": "secret_scanner",
+      "durationMs": 0.09,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.rs",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "malicious.rs",
+      "module": "sbom",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "package.json",
+      "module": "secret_scanner",
+      "durationMs": 0,
+      "findingCount": 0
+    },
+    {
+      "fixture": "package.json",
+      "module": "threat_intel",
+      "durationMs": 0.01,
+      "findingCount": 0
+    },
+    {
+      "fixture": "package.json",
+      "module": "sbom",
+      "durationMs": 3.33,
+      "findingCount": 1
+    }
+  ],
+  "summary": {
+    "secret_scanner": {
+      "count": 54,
+      "medianMs": 0.29,
+      "p95Ms": 2.4,
+      "meanMs": 0.62,
+      "minMs": 0,
+      "maxMs": 8.62
+    },
+    "threat_intel": {
+      "count": 54,
+      "medianMs": 0.02,
+      "p95Ms": 0.04,
+      "meanMs": 0.02,
+      "minMs": 0.01,
+      "maxMs": 0.17
+    },
+    "sbom": {
+      "count": 54,
+      "medianMs": 0,
+      "p95Ms": 0,
+      "meanMs": 0.06,
+      "minMs": 0,
+      "maxMs": 3.33
+    }
+  }
+}

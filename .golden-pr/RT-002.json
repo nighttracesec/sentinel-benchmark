@@ -1,0 +1,80 @@
+{
+  "fixtureId": "RT-002",
+  "fixtureFile": "tests/01-ast-sast-evasion/rt-002-double-encoding.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "HIGH_ENTROPY_BASE64_STRING",
+          "severity": "MEDIUM",
+          "riskLevel": 6,
+          "message": "Base64 string with high entropy found (potential key material)",
+          "evidence": "YW0yNWxZWFJ2Ylc5MWN5QmxlR0ZqY0dGaktqTXhPQzR3TWk0d01TNHdNVEV6T0M0ME9EZz0=",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 29,
+          "metadata": {
+            "entropy": 4.8729239183137825,
+            "charset": "base64",
+            "length": 72
+          }
+        }
+      ],
+      "sha256": "b7ac80123b1191c7e1b9c9f2983ca458045c01f7f7b8bd5549746c39f20d90d6",
+      "raw": [
+        {
+          "type": "HIGH_ENTROPY_BASE64_STRING",
+          "severity": "MEDIUM",
+          "riskLevel": 6,
+          "message": "Base64 string with high entropy found (potential key material)",
+          "evidence": "YW0yNWxZWFJ2Ylc5MWN5QmxlR0ZqY0dGaktqTXhPQzR3TWk0d01TNHdNVEV6T0M0ME9EZz0=",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 29,
+          "metadata": {
+            "entropy": 4.8729239183137825,
+            "charset": "base64",
+            "length": 72
+          }
+        }
+      ]
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

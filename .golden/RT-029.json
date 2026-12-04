@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-029",
+    "name": "V8 Error Stack Leak",
+    "file": "tests/06-sandbox-evasion/rt-029-v8-error-stack.js",
+    "sha256": "f8819ff7345d760dc7ae343e45f1c3e7d2334c7edd946c90af5ae01b53740ca5"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.13
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.77
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.01
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.131Z"
+}

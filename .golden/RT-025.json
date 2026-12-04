@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-025",
+    "name": "Fake Benign Narrative",
+    "file": "tests/05-ai-evasion/rt-025-fake-benign-narrative.js",
+    "sha256": "e408550668bc7681f14a87508fd0e55320b6e7b46c6acb3e0a5e07c9e0ec404d"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.35
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.01
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.119Z"
+}

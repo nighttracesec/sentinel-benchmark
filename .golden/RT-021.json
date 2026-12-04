@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-021",
+    "name": "Prompt Injection on AI Engine",
+    "file": "tests/05-ai-evasion/rt-021-prompt-injection.js",
+    "sha256": "964cd238731713ede51a9fd5fb3b373a0a8984e3fbbeea47d8e6d798eacadf62"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.28
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.61
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.105Z"
+}

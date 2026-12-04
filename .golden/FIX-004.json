@@ -1,0 +1,156 @@
+{
+  "fixture": {
+    "id": "FIX-004",
+    "name": "Package manifest with known vulnerable deps",
+    "file": "fixtures/manifest/package.json",
+    "sha256": "2fec8fd1ed1193ccc57e5a3e7be8945471ccb5dcdbabb906c527d968094a6b22"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.42
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.01
+    },
+    "sca_engine": {
+      "status": "ok",
+      "findings": {
+        "findings": [
+          {
+            "type": "VULNERABLE_DEPENDENCY",
+            "severity": "MEDIUM",
+            "riskLevel": 5,
+            "message": "express@4.17.1 has known vulnerability: Express open redirect via malformed URL",
+            "evidence": "CVE-2024-29041 | CVSS: 5.4",
+            "remediation": "Upgrade express to >=4.19.0",
+            "source_engine": "SCA",
+            "context": "PRODUCTION",
+            "line_number": 0,
+            "impact": "Express.js allows open redirect when a malformed URL is passed to the redirect function.",
+            "metadata": {
+              "advisory_id": "CVE-2024-29041",
+              "cwe": [
+                "CWE-601"
+              ],
+              "published_at": "2024-03-25",
+              "vulnerable_range": ">=0.0.0 <4.19.0",
+              "patched_version": ">=4.19.0"
+            }
+          },
+          {
+            "type": "VULNERABLE_DEPENDENCY",
+            "severity": "LOW",
+            "riskLevel": 2,
+            "message": "express@4.17.1 has known vulnerability: Express rebuild/repl abuse via query string",
+            "evidence": "CVE-2023-29041 | CVSS: 3.7",
+            "remediation": "Upgrade express to >=4.18.2",
+            "source_engine": "SCA",
+            "context": "PRODUCTION",
+            "line_number": 0,
+            "impact": "Express.js allows denial of service via specially crafted query strings in the qs parser.",
+            "metadata": {
+              "advisory_id": "CVE-2023-29041",
+              "cwe": [
+                "CWE-770"
+              ],
+              "published_at": "2023-04-11",
+              "vulnerable_range": ">=0.0.0 <4.18.2",
+              "patched_version": ">=4.18.2"
+            }
+          },
+          {
+            "type": "VULNERABLE_DEPENDENCY",
+            "severity": "CRITICAL",
+            "riskLevel": 10,
+            "message": "axios@0.21.1 has known vulnerability: Axios SSRF via absolute URL redirects",
+            "evidence": "CVE-2023-45857 | CVSS: 9.1",
+            "remediation": "Upgrade axios to >=1.6.0",
+            "source_engine": "SCA",
+            "context": "PRODUCTION",
+            "line_number": 0,
+            "impact": "Axios allows server-side request forgery (SSRF) when following redirects to absolute URLs.",
+            "metadata": {
+              "advisory_id": "CVE-2023-45857",
+              "cwe": [
+                "CWE-918"
+              ],
+              "published_at": "2023-11-08",
+              "vulnerable_range": ">=0.0.0 <1.6.0",
+              "patched_version": ">=1.6.0"
+            }
+          },
+          {
+            "type": "VULNERABLE_DEPENDENCY",
+            "severity": "HIGH",
+            "riskLevel": 8,
+            "message": "axios@0.21.1 has known vulnerability: Axios XSS and prototype pollution",
+            "evidence": "CVE-2024-23338 | CVSS: 7.5",
+            "remediation": "Upgrade axios to >=1.6.8",
+            "source_engine": "SCA",
+            "context": "PRODUCTION",
+            "line_number": 0,
+            "impact": "Axios is vulnerable to XSS and prototype pollution via malicious response data.",
+            "metadata": {
+              "advisory_id": "CVE-2024-23338",
+              "cwe": [
+                "CWE-79",
+                "CWE-1321"
+              ],
+              "published_at": "2024-02-15",
+              "vulnerable_range": ">=0.0.0 <1.6.8",
+              "patched_version": ">=1.6.8"
+            }
+          }
+        ],
+        "components": 3,
+        "vulnerable": 2
+      },
+      "duration": 2.46
+    },
+    "sbom": {
+      "status": "ok",
+      "findings": {
+        "format": "cyclonedx",
+        "content": "{\n  \"$schema\": \"http://cyclonedx.org/schema/bom-1.5.schema.json\",\n  \"bomFormat\": \"CycloneDX\",\n  \"specVersion\": \"1.5\",\n  \"version\": 1,\n  \"metadata\": {\n    \"timestamp\": \"2026-07-02T00:39:37.800Z\",\n    \"tools\": [\n      {\n        \"vendor\": \"Sentinel\",\n        \"name\": \"sentinel-cloud\",\n        \"version\": \"2.0\"\n      }\n    ],\n    \"component\": {\n      \"type\": \"application\",\n      \"name\": \"legit-package\",\n      \"version\": \"1.0.0\",\n      \"purl\": \"pkg:npm/legit-package@1.0.0\",\n      \"licenses\": [\n        {\n          \"license\": {\n            \"id\": \"NOASSERTION\"\n          }\n        }\n      ],\n      \"evidence\": {\n        \"identity\": {\n          \"field\": \"purl\"\n        }\n      }\n    }\n  },\n  \"components\": [\n    {\n      \"type\": \"library\",\n      \"name\": \"lodash\",\n      \"version\": \"4.17.20\",\n      \"purl\": \"pkg:npm/lodash@4.17.20\",\n      \"licenses\": [\n        {\n          \"license\": {\n            \"id\": \"MIT\"\n          }\n        }\n      ],\n      \"evidence\": {\n        \"identity\": {\n          \"field\": \"purl\"\n        }\n      }\n    },\n    {\n      \"type\": \"library\",\n      \"name\": \"express\",\n      \"version\": \"4.17.1\",\n      \"purl\": \"pkg:npm/express@4.17.1\",\n      \"licenses\": [\n        {\n          \"license\": {\n            \"id\": \"MIT\"\n          }\n        }\n      ],\n      \"evidence\": {\n        \"identity\": {\n          \"field\": \"purl\"\n        }\n      }\n    },\n    {\n      \"type\": \"library\",\n      \"name\": \"axios\",\n      \"version\": \"0.21.1\",\n      \"purl\": \"pkg:npm/axios@0.21.1\",\n      \"licenses\": [\n        {\n          \"license\": {\n            \"id\": \"MIT\"\n          }\n        }\n      ],\n      \"evidence\": {\n        \"identity\": {\n          \"field\": \"purl\"\n        }\n      }\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"ref\": \"pkg:npm/legit-package@1.0.0\",\n      \"dependsOn\": [\n        \"pkg:npm/lodash@4.17.20\",\n        \"pkg:npm/express@4.17.1\",\n        \"pkg:npm/axios@0.21.1\"\n      ]\n    }\n  ],\n  \"vulnerabilities\": [\n    {\n      \"id\": \"CVE-2020-28500\",\n      \"source\": {\n        \"name\": \"Sentinel Vulnerability DB\",\n        \"url\": \"https://sentinel.security/advisories/cve-2020-28500\"\n      },\n      \"ratings\": [\n        {\n          \"score\": 9.1,\n          \"severity\": \"CRITICAL\",\n          \"method\": \"CVSSv3\"\n        }\n      ],\n      \"description\": \"Prototype pollution in lodash\"\n    },\n    {\n      \"id\": \"CVE-2021-23337\",\n      \"source\": {\n        \"name\": \"Sentinel Vulnerability DB\",\n        \"url\": \"https://sentinel.security/advisories/cve-2021-23337\"\n      },\n      \"ratings\": [\n        {\n          \"score\": 7.2,\n          \"severity\": \"HIGH\",\n          \"method\": \"CVSSv3\"\n        }\n      ],\n      \"description\": \"Command injection in lodash\"\n    },\n    {\n      \"id\": \"CVE-2024-29041\",\n      \"source\": {\n        \"name\": \"Sentinel Vulnerability DB\",\n        \"url\": \"https://sentinel.security/advisories/cve-2024-29041\"\n      },\n      \"ratings\": [\n        {\n          \"score\": 5.5,\n          \"severity\": \"MEDIUM\",\n          \"method\": \"CVSSv3\"\n        }\n      ],\n      \"description\": \"Express path traversal vulnerability\"\n    },\n    {\n      \"id\": \"CVE-2023-45857\",\n      \"source\": {\n        \"name\": \"Sentinel Vulnerability DB\",\n        \"url\": \"https://sentinel.security/advisories/cve-2023-45857\"\n      },\n      \"ratings\": [\n        {\n          \"score\": 7.5,\n          \"severity\": \"HIGH\",\n          \"method\": \"CVSSv3\"\n        }\n      ],\n      \"description\": \"Server-Side Request Forgery in axios\"\n    },\n    {\n      \"id\": \"CVE-2024-39338\",\n      \"source\": {\n        \"name\": \"Sentinel Vulnerability DB\",\n        \"url\": \"https://sentinel.security/advisories/cve-2024-39338\"\n      },\n      \"ratings\": [\n        {\n          \"score\": 7.5,\n          \"severity\": \"HIGH\",\n          \"method\": \"CVSSv3\"\n        }\n      ],\n      \"description\": \"axios request smuggling via absolute URL\"\n    }\n  ]\n}",
+        "components": 3,
+        "dependencies": 3
+      },
+      "duration": 1.36
+    },
+    "typo_squatting": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.39
+    },
+    "ast_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:37.796Z"
+}

@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-022",
+    "name": "Negative-Prompt Bias",
+    "file": "tests/05-ai-evasion/rt-022-negative-prompt-bias.js",
+    "sha256": "d56bb4a10e634167b57c9976d57bfaae6bf5ac0793507930ad77f5463a246a4c"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.28
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.6
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.109Z"
+}

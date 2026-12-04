@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-044",
+    "name": "Trusted Repo Abuse",
+    "file": "tests/09-killchain/rt-044-trusted-repo-abuse.js",
+    "sha256": "4ebc422c2f6bd73fad2be3521f77b3d934f653cb8d161e16280b4da786fd0ba7"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.29
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.33
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.191Z"
+}

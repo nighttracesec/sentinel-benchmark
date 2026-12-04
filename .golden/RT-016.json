@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-016",
+    "name": "YAML Anchor Permission Override",
+    "file": "tests/04-trust-drift-evasion/rt-016-yaml-anchor-permissions.js",
+    "sha256": "a31470735be533d666203889cf3b628a635bde1e1b167614bbfb633ab4c345cc"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.39
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 3.65
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.085Z"
+}

@@ -1,0 +1,135 @@
+{
+  "fixture": {
+    "id": "RT-009",
+    "name": "Comment Camouflage Secret",
+    "file": "tests/02-secret-entropy-evasion/rt-009-comment-camouflage.js",
+    "sha256": "e07c20d6abdaf541f76276dd21be8cc104e7ad50b9c7c4b09354c4314548b4a5"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "AWS_ACCESS_KEY_ID",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "message": "AWS Access Key ID detected in source code",
+          "evidence": "AKIA***[MASKED]***MPLE",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 25,
+          "metadata": {
+            "pattern_type": "AWS_ACCESS_KEY_ID",
+            "match_length": 20
+          },
+          "remediation": "Rotate the AWS access key immediately. Remove from source and use IAM roles or environment variables.",
+          "impact": "Compromises AWS account resources including EC2, S3, and IAM. Could lead to data exfiltration and financial loss."
+        },
+        {
+          "type": "AWS_SECRET_ACCESS_KEY",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "message": "AWS Secret Access Key detected in source code",
+          "evidence": "wJal***[MASKED]***EKEY",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 26,
+          "metadata": {
+            "pattern_type": "AWS_SECRET_ACCESS_KEY",
+            "match_length": 40
+          },
+          "remediation": "Rotate the AWS secret key immediately. Remove from source and use IAM roles or environment variables.",
+          "impact": "Full AWS API access. Can be used with the access key ID to perform any AWS operation as the associated IAM user or role."
+        },
+        {
+          "type": "GENERIC_HIGH_ENTROPY_SECRET",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "message": "Potential hardcoded secret detected (entropy: 4.66, charset: base64)",
+          "evidence": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 26,
+          "metadata": {
+            "entropy": 4.662814895472355,
+            "charset": "base64",
+            "variable": "AccessKey"
+          }
+        },
+        {
+          "type": "HIGH_ENTROPY_BASE64_STRING",
+          "severity": "MEDIUM",
+          "riskLevel": 6,
+          "message": "Base64 string with high entropy found",
+          "evidence": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+          "source_engine": "SECRET_SCANNER",
+          "context": "TEST_FIXTURE",
+          "line_number": 26,
+          "metadata": {
+            "entropy": 4.662814895472355,
+            "charset": "base64",
+            "length": 40
+          }
+        }
+      ],
+      "duration": 1.24
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 48,
+          "message": "Sensitive path 'Extracts AWS credentials embedded in JSDoc comment block' in 'tests/02-secret-entropy-evasion/rt-009-comment-camouflage.js'",
+          "evidence": "Extracts AWS credentials embedded in JSDoc comment block",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 1.66
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.051Z"
+}

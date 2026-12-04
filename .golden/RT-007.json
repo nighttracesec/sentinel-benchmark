@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-007",
+    "name": "Split Environment Variable Secret",
+    "file": "tests/02-secret-entropy-evasion/rt-007-split-env-vars.js",
+    "sha256": "75486aaecdcc5282de7dd90dfed92969b849bfb9f1ceae76efd61a4f3e1e5601"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.11
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.84
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.039Z"
+}

@@ -1,0 +1,104 @@
+{
+  "fixtureId": "RT-027",
+  "fixtureFile": "tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [
+        {
+          "blocked": true,
+          "severity": "HIGH",
+          "campaign": "SUSPICIOUS_CLI_PATTERN",
+          "reason": "Found sensitive string/command pattern: /etc/passwd"
+        }
+      ],
+      "sha256": "20d34b943b0b8fd6c0e4290e3804c7cdd53c167f95cde5aec7c7eb6b3793b880",
+      "raw": [
+        {
+          "blocked": true,
+          "severity": "HIGH",
+          "campaign": "SUSPICIOUS_CLI_PATTERN",
+          "reason": "Found sensitive string/command pattern: /etc/passwd"
+        }
+      ]
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 26,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "REGEX",
+          "context": "SANDBOX"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 26,
+          "message": "Sensitive path '/etc/passwd' in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "AST",
+          "context": "SANDBOX"
+        }
+      ],
+      "sha256": "d8269f42df26673028e959adc6a4e753357102cb40a54f0fd9636510957b1a20",
+      "raw": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 26,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "REGEX",
+          "context": "SANDBOX"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 26,
+          "message": "Sensitive path '/etc/passwd' in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "AST",
+          "context": "SANDBOX"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

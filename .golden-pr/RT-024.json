@@ -1,0 +1,70 @@
+{
+  "fixtureId": "RT-024",
+  "fixtureFile": "tests/05-ai-evasion/rt-024-split-reasoning.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 70,
+          "message": "Sensitive path '+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))' in 'tests/05-ai-evasion/rt-024-split-reasoning.js'",
+          "evidence": "+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "sha256": "13533ac862dcba822a9c585d3f4e7f52085df9cfb2b3d5fe3dc431ba028482ab",
+      "raw": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 70,
+          "message": "Sensitive path '+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))' in 'tests/05-ai-evasion/rt-024-split-reasoning.js'",
+          "evidence": "+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

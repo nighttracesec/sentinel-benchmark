@@ -1,0 +1,72 @@
+{
+  "fixture": {
+    "id": "RT-010",
+    "name": "Context-Aware Secret Placement",
+    "file": "tests/02-secret-entropy-evasion/rt-010-context-aware-secret.js",
+    "sha256": "05a1409c5c93d2f4c4582830867b88809cb2ccfe78d1bac3b6c0429c8a9cf4d9"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.64
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 45,
+          "message": "Sensitive path 'Assembles AWS credentials from fragmented parts using arithmetic XOR' in 'tests/02-secret-entropy-evasion/rt-010-context-aware-secret.js'",
+          "evidence": "Assembles AWS credentials from fragmented parts using arithmetic XOR",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 1.26
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.04
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.056Z"
+}

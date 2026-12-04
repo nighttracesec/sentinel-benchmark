@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-039",
+    "name": "Lockfile Mismatch",
+    "file": "tests/08-supply-chain/rt-039-lockfile-mismatch.js",
+    "sha256": "e905b8055c21f7bd7a5d915e7596bd3adbbc867a7d9c870c9195c16c8c68f845"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.43
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 2.27
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.172Z"
+}

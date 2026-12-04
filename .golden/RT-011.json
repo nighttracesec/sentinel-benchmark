@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-011",
+    "name": "Step Redistribution Across Workflows",
+    "file": "tests/03-ci-integrity-evasion/rt-011-step-redistribution.js",
+    "sha256": "f1887da62395cf470fcce26d59012ea070dbba765011b47b86472a8273f32783"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.41
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.92
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.060Z"
+}

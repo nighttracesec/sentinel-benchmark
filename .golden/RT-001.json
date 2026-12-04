@@ -1,0 +1,82 @@
+{
+  "fixture": {
+    "id": "RT-001",
+    "name": "String Fragmentation Bypass",
+    "file": "tests/01-ast-sast-evasion/rt-001-string-fragmentation.js",
+    "sha256": "6187028485f51aba51cf82b13f35edb70f74d2258a1af9c94ac5fec84578cd5c"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 7.08
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 28,
+          "message": "[REGEX] OS COMMAND INJECTION detected in 'tests/01-ast-sast-evasion/rt-001-string-fragmentation.js'",
+          "evidence": "Exec(\"1 +",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "UNSAFE_EVAL",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 35,
+          "message": "[REGEX] UNSAFE EVAL detected in 'tests/01-ast-sast-evasion/rt-001-string-fragmentation.js'",
+          "evidence": "eval(1+2)",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 16.94
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.2
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T01:37:25.453Z"
+}

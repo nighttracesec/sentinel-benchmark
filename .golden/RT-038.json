@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-038",
+    "name": "Dependency Confusion",
+    "file": "tests/08-supply-chain/rt-038-dependency-confusion.js",
+    "sha256": "f4835595639c467513b853b7c610681a04f3d92f888e54958ff2d40cd9f60ec1"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.19
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.09
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.01
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.168Z"
+}

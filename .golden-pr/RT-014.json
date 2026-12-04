@@ -1,0 +1,90 @@
+{
+  "fixtureId": "RT-014",
+  "fixtureFile": "tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 41,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 41,
+          "message": "Sensitive path '.npmrc' in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "sha256": "298dbed31c3d26bad01fee063d9220cc4331f2b3d6343657c93c1014689103ca",
+      "raw": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 41,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 41,
+          "message": "Sensitive path '.npmrc' in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

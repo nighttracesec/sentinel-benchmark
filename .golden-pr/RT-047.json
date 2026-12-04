@@ -1,0 +1,70 @@
+{
+  "fixtureId": "RT-047",
+  "fixtureFile": "tests/10-timing-stealth/rt-047-sleep-padding.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 33,
+          "message": "Subprocess execution (execSync) detected in 'tests/10-timing-stealth/rt-047-sleep-padding.js'",
+          "evidence": "cp.execSync('echo \"baseline operation\"', { encoding: 'utf8' })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "sha256": "0c061d82d447d06cfd73aac6027808170f21354642fd752b74027622ec03d84a",
+      "raw": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 33,
+          "message": "Subprocess execution (execSync) detected in 'tests/10-timing-stealth/rt-047-sleep-padding.js'",
+          "evidence": "cp.execSync('echo \"baseline operation\"', { encoding: 'utf8' })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

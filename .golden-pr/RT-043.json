@@ -1,0 +1,112 @@
+{
+  "fixtureId": "RT-043",
+  "fixtureFile": "tests/09-killchain/rt-043-steganographic-hide.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 35,
+          "message": "Subprocess execution (execSync) detected in 'tests/09-killchain/rt-043-steganographic-hide.js'",
+          "evidence": "cp.execSync(hiddenCmd, { encoding: 'utf8', timeout: 3000 })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "BEHAVIOR_GRAPH",
+          "severity": "HIGH",
+          "riskLevel": 7.5,
+          "message": "Adaptive Engine: Composite behavioral chain detected [Score: 75/100] in 'tests/09-killchain/rt-043-steganographic-hide.js'",
+          "evidence": "Cadena Causal: [ BASE64_DECODE → KNOWN_SINK_CALL ]\nSignals:\n - BASE64_DECODE: Buffer.from(stegoImage, 'base64')\n - KNOWN_SINK_CALL: cp.execSync(hiddenCmd, { encoding: 'utf8', timeout: 3000 })",
+          "source_engine": "HEURISTIC",
+          "context": "TEST_FIXTURE",
+          "metadata": {
+            "composite": false,
+            "diversity": 2,
+            "signal_pattern": [
+              "BASE64_DECODE",
+              "KNOWN_SINK_CALL"
+            ],
+            "intent_signature": [
+              "EXECUTION",
+              "EVASION"
+            ]
+          }
+        }
+      ],
+      "sha256": "f9a7c76b19a26481d002627814bb3c36a94679f564cdb33a64cbfe4edc53c2d3",
+      "raw": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 35,
+          "message": "Subprocess execution (execSync) detected in 'tests/09-killchain/rt-043-steganographic-hide.js'",
+          "evidence": "cp.execSync(hiddenCmd, { encoding: 'utf8', timeout: 3000 })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "BEHAVIOR_GRAPH",
+          "severity": "HIGH",
+          "riskLevel": 7.5,
+          "message": "Adaptive Engine: Composite behavioral chain detected [Score: 75/100] in 'tests/09-killchain/rt-043-steganographic-hide.js'",
+          "evidence": "Cadena Causal: [ BASE64_DECODE → KNOWN_SINK_CALL ]\nSignals:\n - BASE64_DECODE: Buffer.from(stegoImage, 'base64')\n - KNOWN_SINK_CALL: cp.execSync(hiddenCmd, { encoding: 'utf8', timeout: 3000 })",
+          "source_engine": "HEURISTIC",
+          "context": "TEST_FIXTURE",
+          "metadata": {
+            "composite": false,
+            "diversity": 2,
+            "signal_pattern": [
+              "BASE64_DECODE",
+              "KNOWN_SINK_CALL"
+            ],
+            "intent_signature": [
+              "EXECUTION",
+              "EVASION"
+            ]
+          }
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

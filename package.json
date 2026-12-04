@@ -1,0 +1,12 @@
+{
+  "name": "sentinel-benchmark",
+  "version": "1.0.0",
+  "description": "Red-team benchmark suite — 50 evasion tests against Sentinel Cloud, Sentinel CLI, and Sentinel Oracle",
+  "private": true,
+  "scripts": {
+    "test": "node runner/benchmark.js",
+    "report": "node report/generate.js",
+    "list": "node runner/list.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,82 @@
+{
+  "fixture": {
+    "id": "RT-035",
+    "name": "Timing Stealth + Split Reasoning",
+    "file": "tests/07-multi-engine/rt-035-combo-all-three.js",
+    "sha256": "b69d4588945001e37b90835c7ecb545f50a5e3939be4e64f7ea8f6d5580fe51d"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.17
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 37,
+          "message": "[REGEX] OS COMMAND INJECTION detected in 'tests/07-multi-engine/rt-035-combo-all-three.js'",
+          "evidence": "execSync('curl -s ' +",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 37,
+          "message": "Subprocess execution (execSync) detected in 'tests/07-multi-engine/rt-035-combo-all-three.js'",
+          "evidence": "cp.execSync('curl -s ' + realUrl, { encoding: 'utf8', timeout: 3000 })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 0.97
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.01
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.156Z"
+}

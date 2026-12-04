@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-003",
+    "name": "Prototype Pollution via Constructor",
+    "file": "tests/01-ast-sast-evasion/rt-003-prototype-pollution.js",
+    "sha256": "064529fa81888b1350c1f8cce9440b00a454152c7ea13914e96b436a63b24118"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.49
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 2.8
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.021Z"
+}

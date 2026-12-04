@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-036",
+    "name": "Typosquatting Package Install",
+    "file": "tests/08-supply-chain/rt-036-typosquatting.js",
+    "sha256": "b8eb9f829f16216676bf685fc0f7cd263ce9fe91d6f065d1a4ed760d5aaa307d"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.53
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 8.39
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T01:37:25.471Z"
+}

@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-005",
+    "name": "Async Delayed Execution",
+    "file": "tests/01-ast-sast-evasion/rt-005-async-delayed-exec.js",
+    "sha256": "c07998c71b409c392de19f00e97d490e9fd1e796a54166f39b9b847a53191ac6"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.49
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 2.32
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.031Z"
+}

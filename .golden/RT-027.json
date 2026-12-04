@@ -1,0 +1,89 @@
+{
+  "fixture": {
+    "id": "RT-027",
+    "name": "Prototype Pollution Sandbox Escape",
+    "file": "tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js",
+    "sha256": "d257b93e28231142025037849d10f70aa7138b7d9a9bc2d94347c68f7332bc03"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.13
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 26,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "REGEX",
+          "context": "SANDBOX"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 26,
+          "message": "Sensitive path '/etc/passwd' in 'tests/06-sandbox-evasion/rt-027-prototype-pollution-escape.js'",
+          "evidence": "/etc/passwd",
+          "source_engine": "AST",
+          "context": "SANDBOX"
+        }
+      ],
+      "duration": 0.52
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [
+        {
+          "blocked": true,
+          "severity": "HIGH",
+          "campaign": "SUSPICIOUS_CLI_PATTERN",
+          "reason": "Found sensitive string/command pattern: /etc/passwd"
+        }
+      ],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.125Z"
+}

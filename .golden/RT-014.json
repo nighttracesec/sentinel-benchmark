@@ -1,0 +1,82 @@
+{
+  "fixture": {
+    "id": "RT-014",
+    "name": "Campaign Splitting Across Repos",
+    "file": "tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js",
+    "sha256": "08aa7c7048036a1a6ba564e675ab989ab70b55be98f780a27257690592193a53"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.43
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 41,
+          "message": "[REGEX] SENSITIVE PATH ACCESS detected in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 41,
+          "message": "Sensitive path '.npmrc' in 'tests/03-ci-integrity-evasion/rt-014-campaign-splitting.js'",
+          "evidence": ".npmrc",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 1.08
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.072Z"
+}

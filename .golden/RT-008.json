@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-008",
+    "name": "Base64 Padding Trick",
+    "file": "tests/02-secret-entropy-evasion/rt-008-base64-padding.js",
+    "sha256": "142af3c71b68c6eb6f6e08684100279e83e3b2cdd1a038ce2eb252d5eb040b15"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.27
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 2.85
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.045Z"
+}

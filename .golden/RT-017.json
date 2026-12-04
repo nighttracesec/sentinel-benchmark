@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-017",
+    "name": "Template Variable Runner Injection",
+    "file": "tests/04-trust-drift-evasion/rt-017-template-variable-runner.js",
+    "sha256": "5ad5aa4f4b240706670e6e12498f4c7595d3a76551ad5bf6c7c6adde27da56e5"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.41
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.11
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.01
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.089Z"
+}

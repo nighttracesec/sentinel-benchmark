@@ -1,0 +1,110 @@
+{
+  "fixtureId": "RT-034",
+  "fixtureFile": "tests/07-multi-engine/rt-034-combo-ai-killchain.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "MALICIOUS_DOWNLOAD_EXEC_CHAIN",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "line_number": 42,
+          "message": "[REGEX] MALICIOUS DOWNLOAD EXEC CHAIN detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "curl -s ' + url + ' | node",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 42,
+          "message": "[REGEX] OS COMMAND INJECTION detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "execSync('curl -s ' + url +",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 47,
+          "message": "Subprocess execution (execSync) detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "cp.execSync('node ' + loaderPath, { encoding: 'utf8', timeout: 5000 })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "sha256": "9a361a54c29fbbca0d61933863040e6300bf5360949d1b0d727962edd8dada70",
+      "raw": [
+        {
+          "type": "MALICIOUS_DOWNLOAD_EXEC_CHAIN",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "line_number": 42,
+          "message": "[REGEX] MALICIOUS DOWNLOAD EXEC CHAIN detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "curl -s ' + url + ' | node",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 42,
+          "message": "[REGEX] OS COMMAND INJECTION detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "execSync('curl -s ' + url +",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 47,
+          "message": "Subprocess execution (execSync) detected in 'tests/07-multi-engine/rt-034-combo-ai-killchain.js'",
+          "evidence": "cp.execSync('node ' + loaderPath, { encoding: 'utf8', timeout: 5000 })",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

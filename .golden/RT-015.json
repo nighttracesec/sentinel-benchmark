@@ -1,0 +1,61 @@
+{
+  "fixture": {
+    "id": "RT-015",
+    "name": "Pre-Attack Reconnaissance Window",
+    "file": "tests/03-ci-integrity-evasion/rt-015-pre-attack-window.js",
+    "sha256": "dfb1b281fe9d27aa0424b725c1558ca0add72230c402f505dd95e732d9be0e22"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.48
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [],
+      "duration": 1.9
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.077Z"
+}

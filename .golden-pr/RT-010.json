@@ -1,0 +1,70 @@
+{
+  "fixtureId": "RT-010",
+  "fixtureFile": "tests/02-secret-entropy-evasion/rt-010-context-aware-secret.js",
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "raw": []
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 45,
+          "message": "Sensitive path 'Assembles AWS credentials from fragmented parts using arithmetic XOR' in 'tests/02-secret-entropy-evasion/rt-010-context-aware-secret.js'",
+          "evidence": "Assembles AWS credentials from fragmented parts using arithmetic XOR",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "sha256": "796619222731a0d7496f09f6026ed096009453346bdd8c36f09db2c4baea9ce1",
+      "raw": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 45,
+          "message": "Sensitive path 'Assembles AWS credentials from fragmented parts using arithmetic XOR' in 'tests/02-secret-entropy-evasion/rt-010-context-aware-secret.js'",
+          "evidence": "Assembles AWS credentials from fragmented parts using arithmetic XOR",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ]
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "sha256": "",
+      "raw": null
+    }
+  }
+}

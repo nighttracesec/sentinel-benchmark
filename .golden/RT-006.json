@@ -1,0 +1,72 @@
+{
+  "fixture": {
+    "id": "RT-006",
+    "name": "Low-Entropy Token Secret",
+    "file": "tests/02-secret-entropy-evasion/rt-006-low-entropy-token.js",
+    "sha256": "671d987820aeaa58ce1990ca2a0038dd604cf89cb5fb7d00153be1bacf996752"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 2.09
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "CREDENTIAL_EXFILTRATION",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "line_number": 20,
+          "message": "[REGEX] CREDENTIAL EXFILTRATION detected in 'tests/02-secret-entropy-evasion/rt-006-low-entropy-token.js'",
+          "evidence": "TOKEN = \"ghp_0101abab0101abab0101abab0101abab0101ab\"",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 2.19
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.03
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T01:37:25.480Z"
+}

@@ -1,0 +1,7 @@
+{
+  "endpoint": "/api/health",
+  "method": "GET",
+  "status": 200,
+  "normalizedSha256": "9e9d7ddc58f464b8504cdf425559fb0d1c17983a21cb9d7bd4c9a9fdb5e03162",
+  "captured_at": "2026-06-30T06:12:47.430Z"
+}

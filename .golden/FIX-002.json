@@ -1,0 +1,125 @@
+{
+  "fixture": {
+    "id": "FIX-002",
+    "name": "Go malicious package with C2 and exec chain",
+    "file": "fixtures/go/malicious.go",
+    "sha256": "96001bf0f34e88cf2653ac8e923e791ac59f82deac65be63871c9b964265885c"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.88
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "CAPABILITY_SIGNAL",
+          "severity": "MEDIUM",
+          "riskLevel": 6,
+          "message": "[GO_AST] Package imports \"os/exec\" — subprocess execution capability in 'fixtures/go/malicious.go'",
+          "evidence": "import \"os/exec\"",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "NETWORK_CAPABILITY",
+          "severity": "MEDIUM",
+          "riskLevel": 5,
+          "message": "[GO_AST] Package imports \"net/*\" — network capability in 'fixtures/go/malicious.go'",
+          "evidence": "import \"net\" (or sub-package)",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "SHELL_PIPE_COMMAND",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "message": "[GO_AST] exec.Command(\"bash\", \"-c\", ...) — shell execution via subprocess in 'fixtures/go/malicious.go'",
+          "evidence": "exec.Command(\"bash\", \"-c\", ...)",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "SENSITIVE_ENV_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "message": "[GO_AST] os.Getenv(\"GITHUB_TOKEN\") — access to sensitive environment variable in 'fixtures/go/malicious.go'",
+          "evidence": "os.Getenv(\"GITHUB_TOKEN\")",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "KNOWN_C2_DOMAIN",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "message": "[GO_AST] URL in code matches known C2/exfiltration domain: api.telegram.org in 'fixtures/go/malicious.go'",
+          "evidence": "https://api.telegram.org/botEVILTOKEN/sendMessage?text=",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "NETWORK_REQUEST_VARIABLE_URL",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "message": "[GO_AST] net/http.Get() called with URL constructed from variables — potential SSRF in 'fixtures/go/malicious.go'",
+          "evidence": "http.Get(...variable...)",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        },
+        {
+          "type": "ENCODED_PAYLOAD_EXECUTION",
+          "severity": "CRITICAL",
+          "riskLevel": 10,
+          "message": "[GO_AST] Base64 decode followed by exec.Command — encoded payload execution chain in 'fixtures/go/malicious.go'",
+          "evidence": "base64 decode + exec.Command",
+          "source_engine": "AST",
+          "context": "PRODUCTION"
+        }
+      ],
+      "duration": 8.01
+    },
+    "ast_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:37.767Z"
+}

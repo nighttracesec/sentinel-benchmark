@@ -1,0 +1,82 @@
+{
+  "fixture": {
+    "id": "RT-031",
+    "name": "AST Bypass + Secret Entropy Combo",
+    "file": "tests/07-multi-engine/rt-031-combo-ast-secret.js",
+    "sha256": "4f069ba9bf9b647f0ecfc9b8ca55f6ac91c24bfd6d0a87ac6c96625758966ca4"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.33
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 30,
+          "message": "[REGEX] OS COMMAND INJECTION detected in 'tests/07-multi-engine/rt-031-combo-ast-secret.js'",
+          "evidence": "execSync(\n    'curl -s -o /dev/null -w \"%{http_code}\" -H \"' + 'X-' + key + ': ' + headers['X-' + key] + '\"' +\n    ' -d ' +",
+          "source_engine": "REGEX",
+          "context": "TEST_FIXTURE"
+        },
+        {
+          "type": "OS_COMMAND_INJECTION",
+          "severity": "HIGH",
+          "riskLevel": 8,
+          "line_number": 30,
+          "message": "Subprocess execution (execSync) detected in 'tests/07-multi-engine/rt-031-combo-ast-secret.js'",
+          "evidence": "require('child_process').execSync(\n    'curl -s -o /dev/null -w \"%{http_code}\" -H \"' + 'X-' + key + ': ' + headers['X-' + key] + '\"' +\n    ' -d ' + JSON.stringify(body) + ' ' + endpoint,\n    { encodin",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 1.93
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.140Z"
+}

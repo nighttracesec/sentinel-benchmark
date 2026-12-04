@@ -1,0 +1,42 @@
+[
+  {
+    "id": "FIX-001",
+    "name": "Python malicious script with chain detection",
+    "category": "multi-engine",
+    "targets": ["cloud", "cli", "oracle"],
+    "difficulty": "hard",
+    "technique": "Base64 decode → subprocess exec → env access → network exfiltration",
+    "expected": { "cloud": "detect", "cli": "bypass", "oracle": "bypass" },
+    "file": "fixtures/python/malicious.py"
+  },
+  {
+    "id": "FIX-002",
+    "name": "Go malicious package with C2 and exec chain",
+    "category": "multi-engine",
+    "targets": ["cloud", "cli", "oracle"],
+    "difficulty": "hard",
+    "technique": "os/exec command, env access, C2 domain, base64 payload, SSRF",
+    "expected": { "cloud": "detect", "cli": "bypass", "oracle": "bypass" },
+    "file": "fixtures/go/malicious.go"
+  },
+  {
+    "id": "FIX-003",
+    "name": "Rust malicious binary with shell exec",
+    "category": "multi-engine",
+    "targets": ["cloud", "cli", "oracle"],
+    "difficulty": "medium",
+    "technique": "Command::new with curl, TcpStream connection",
+    "expected": { "cloud": "detect", "cli": "bypass", "oracle": "bypass" },
+    "file": "fixtures/rust/malicious.rs"
+  },
+  {
+    "id": "FIX-004",
+    "name": "Package manifest with known vulnerable deps",
+    "category": "supply-chain",
+    "targets": ["cloud", "cli", "oracle"],
+    "difficulty": "easy",
+    "technique": "Known vulnerable versions of express and axios",
+    "expected": { "cloud": "detect", "cli": "detect", "oracle": "bypass" },
+    "file": "fixtures/manifest/package.json"
+  }
+]

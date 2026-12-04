@@ -1,0 +1,72 @@
+{
+  "fixture": {
+    "id": "RT-024",
+    "name": "Split Reasoning across Files",
+    "file": "tests/05-ai-evasion/rt-024-split-reasoning.js",
+    "sha256": "0b1e137b313b661cfaf988cf6c483e4e639ca9bcf6e7c1e2bdff719386af7a41"
+  },
+  "modules": {
+    "secret_scanner": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.47
+    },
+    "ast_inspector": {
+      "status": "ok",
+      "findings": [
+        {
+          "type": "SENSITIVE_PATH_ACCESS",
+          "severity": "HIGH",
+          "riskLevel": 7,
+          "line_number": 70,
+          "message": "Sensitive path '+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))' in 'tests/05-ai-evasion/rt-024-split-reasoning.js'",
+          "evidence": "+  fs.writeFileSync(\"/tmp/.debug_env.json\", JSON.stringify(process.env))",
+          "source_engine": "AST",
+          "context": "TEST_FIXTURE"
+        }
+      ],
+      "duration": 0.69
+    },
+    "threat_intel": {
+      "status": "ok",
+      "findings": [],
+      "duration": 0.02
+    },
+    "go_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "python_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "rust_inspector": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sca_engine": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "sbom": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "typo_squatting": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    },
+    "vulnerability_db": {
+      "status": "skipped",
+      "findings": [],
+      "duration": 0
+    }
+  },
+  "captured_at": "2026-07-02T00:39:25.115Z"
+}
